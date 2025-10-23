@@ -1,0 +1,91 @@
+---
+title: "ASK Phase — Business Case and Analytical Questions"
+author: "Evans G."
+date: "2025-10-22"
+output: html_document
+---
+
+# 1. Project Overview
+
+**Project Title:** Customer Sentiment and Sales Drivers for a Beverage Brand  
+**Business Domain:** Consumer Products (Beverage Industry)  
+**Organization Context:**  
+PureSip Beverages is a mid-sized consumer beverage company producing soft drinks and flavored sparkling water. The marketing and sales teams want to understand how customer sentiment impacts sales performance across regions and product lines.
+
+---
+
+# 2. Problem Definition (Business Case)
+
+## 2.1 Business Problem
+Customers leave reviews and ratings for PureSip products on various online platforms.  
+Management believes sentiment and satisfaction significantly affect sales, but there is no quantitative validation.  
+Your task is to determine whether customer sentiment **drives sales performance** and to identify which product attributes (flavor, price, sugar level, packaging) influence satisfaction.
+
+## 2.2 Analytical Purpose
+To extract, quantify, and model customer sentiment and its relationship with product sales to guide marketing and product decisions.
+
+## 2.3 Key Business Impact
+- Identify top sentiment drivers that correlate with high sales.  
+- Support marketing campaign targeting based on sentiment trends.  
+- Build an evidence-based sentiment forecasting model for decision support.
+
+---
+
+# 3. Stakeholder Map
+
+| Stakeholder | Role | Data Need | Decision Interest |
+|--------------|------|------------|------------------|
+| **Marketing Director** | Oversees campaigns | Wants to know which sentiments impact brand perception | Improve campaign messaging |
+| **Sales Manager** | Tracks product performance | Needs regional sentiment vs. sales data | Optimize stock and promotions |
+| **Product Development Team** | Designs new flavors | Seeks features that cause positive/negative feedback | Innovate product attributes |
+| **Data Analytics Lead** | Manages data infrastructure | Needs reproducible analysis workflow | Maintain analytics quality |
+
+---
+
+# 4. Analytical Questions (SMART Format)
+
+| # | Analytical Question | Measurable Outcome | Tool Priority |
+|---|----------------------|--------------------|---------------|
+| 1 | What are the top-performing products by region and month? | Monthly sales totals and % change | Excel / SQL |
+| 2 | How does customer sentiment correlate with sales trends? | Pearson correlation between sentiment score and sales | R |
+| 3 | Which product attributes most influence customer satisfaction? | Regression coefficients or variable importance ranking | R |
+| 4 | Can sentiment trends be used to predict future sales? | Predictive R² or RMSE from regression/time-series model | R |
+| 5 | How do marketing spend and sentiment jointly affect sales? *(optional)* | Multi-variable regression results | SQL / R |
+
+---
+
+# 5. Success Metrics
+
+| Metric | Target | Rationale |
+|---------|---------|------------|
+| **Correlation Strength** | r > 0.6 | Strong positive relationship between sentiment and sales |
+| **Forecast Accuracy (RMSE)** | < 10% error | Reliable predictive capability |
+| **Sentiment Classification Accuracy** | ≥ 80% | Valid sentiment modeling |
+| **Insights Adoption Rate** | 100% of stakeholder reports use analysis | Demonstrates business impact |
+
+---
+
+# 6. Expected Deliverables
+
+- Cleaned and merged dataset (Sales + Reviews + Marketing Spend)  
+- Sentiment analysis model and correlation results  
+- Predictive regression model for sales forecasting  
+- Executive summary dashboard in Tableau  
+- R Markdown report documenting methodology and findings  
+
+---
+
+# 7. Next Steps
+
+Upon approval of this ASK phase, proceed to the **PLAN phase**, where we will define:
+- Project scope and milestones  
+- KPIs and success criteria  
+- The formal Statement of Work (SOW)  
+- Tool and data governance framework  
+
+---
+
+# 8. References
+
+- Kaggle Beverage Sales Dataset: <https://www.kaggle.com/datasets/sebastianwillmann/beverage-sales> - Amazon Fine Food Reviews: <https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews>  
+- Google Data Analytics Framework (APAPASA Model)  

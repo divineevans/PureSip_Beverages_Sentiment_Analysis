@@ -1,0 +1,23 @@
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+.Rproj
+.Ruserdata
+
+# Data
+03_Prepare/data/raw/
+03_Prepare/data/clean/
+*.csv
+*.xlsx
+
+# Outputs
+outputs/
+docs/
+*.html
+*.pdf
+*.pptx
+
+# System
+.DS_Store
+Thumbs.db

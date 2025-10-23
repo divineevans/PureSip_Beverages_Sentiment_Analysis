@@ -1,0 +1,141 @@
+---
+title: "PLAN Phase — Statement of Work (SOW)"
+author: "Evans G."
+date: "2025-10-22"
+output: html_document
+---
+
+# 1. Project Overview
+
+**Project Title:** Customer Sentiment and Sales Drivers for a Beverage Brand  
+**Business Domain:** Consumer Products (Beverage Industry)  
+**Organization:** PureSip Beverages  
+**Project Duration:** 6–8 Weeks  
+**Analyst:** Evans G.  
+
+---
+
+# 2. Objective
+
+To integrate **sales data** and **customer review data**, quantify customer sentiment, and determine the statistical relationship between sentiment, product attributes, and sales performance.  
+
+**The analysis aims to:**  
+- Validate whether sentiment impacts sales volume.  
+- Identify top-performing product features and regions.  
+- Build a predictive model to estimate sales performance using sentiment data.
+
+**The final deliverables will include:**  
+- Clean, merged dataset (sales + reviews)  
+- Sentiment analysis model in R  
+- Regression or forecasting model  
+- Tableau dashboard  
+- Executive summary report (R Markdown)
+
+---
+
+# 3. Scope of Work
+
+| **Phase** | **Description** | **Primary Tools** |
+|------------|------------------|------------------|
+| **Ask** | Define business case, analytical questions, and stakeholders. | R Markdown |
+| **Plan** | Develop project roadmap, KPIs, timeline, and SOW. | R Markdown / Excel |
+| **Prepare** | Clean and integrate datasets; document all data transformations. | SQL / R (tidyverse) |
+| **Analyze** | Perform sentiment analysis, correlation, regression, and predictive modeling. | R |
+| **Share** | Develop Tableau dashboard and final summary report. | Tableau / R Markdown |
+| **Act** | Present insights and data-driven recommendations. | R Markdown + Slides |
+
+---
+
+# 4. Deliverables
+
+| **Deliverable** | **Description** | **Format** |
+|------------------|------------------|-------------|
+| Business Case & Analytical Questions | Approved ASK phase deliverable | R Markdown |
+| Statement of Work (SOW) | Defines scope, KPIs, timeline, governance | R Markdown |
+| Data Changelog | Detailed log of all data cleaning and transformation steps | README.md |
+| Sentiment Analysis Model | Text mining and sentiment extraction in R | R Script (.R) |
+| Regression / Forecast Model | Predictive relationship between sentiment and sales | R Script (.R) |
+| Tableau Dashboard | Executive visual summary of key insights | Tableau Workbook (.twbx) |
+| Final Executive Report | Summary of entire APAPASA workflow | R Markdown (HTML/PDF) |
+
+---
+
+# 5. Success Metrics (KPIs)
+
+| **KPI** | **Description** | **Target** |
+|----------|-----------------|-------------|
+| **Sentiment–Sales Correlation** | Pearson’s r between mean sentiment and sales volume | > 0.6 |
+| **Model Predictive Accuracy** | Improvement in R² or RMSE over baseline | ≥ 15% |
+| **Data Quality Index** | Missing or invalid records after cleaning | < 2% |
+| **Dashboard Adoption** | Percentage of stakeholders using Tableau dashboard | 100% |
+
+---
+
+# 6. Timeline (6-Week Example)
+
+| **Week** | **Phase** | **Key Outputs** |
+|-----------|------------|-----------------|
+| 1 | ASK | Business case and analytical questions |
+| 2 | PLAN | SOW and project roadmap approval |
+| 3–4 | PREPARE | Data cleaning, merging, and sentiment tokenization |
+| 5 | ANALYZE | Modeling, statistical tests, and validation |
+| 6 | SHARE & ACT | Tableau dashboard and executive presentation |
+
+---
+
+# 7. Risks and Mitigation
+
+| **Risk** | **Potential Impact** | **Mitigation Strategy** |
+|-----------|----------------------|---------------------------|
+| Dataset schema mismatch (sales vs. reviews) | Data merge errors or loss of integrity | Standardize keys, create a data dictionary |
+| Sparse or unbalanced review text | Skewed sentiment model | Text sampling, bootstrapping, or stratified sampling |
+| Model overfitting | Poor generalization to unseen data | Cross-validation and test/validation splits |
+| Time constraints | Incomplete or rushed analysis | Modular deadlines with clear phase checkpoints |
+
+---
+
+# 8. Governance & Quality Assurance
+
+**Version Control:**  
+All work will be versioned and documented in GitHub using the APAPASA folder structure:
+
+
+**Data Documentation:**  
+- All data transformations will be logged in the **Data Changelog** section of the README file.  
+- Each cleaning step must include *statistical justification* (why a record was removed, transformed, or imputed).
+
+**Coding Standards:**  
+- R scripts use `tidyverse`, `lubridate`, `stringr`, and `tidymodels`.  
+- SQL scripts use BigQuery-compatible syntax.  
+- Every code block includes inline comments describing statistical rationale.  
+
+**Review Process:**  
+- All outputs undergo a peer-style review before being merged into the main GitHub branch.  
+- Tableau dashboards reviewed for interpretability and stakeholder relevance.
+
+---
+
+# 9. Approval
+
+| **Role** | **Name** | **Signature** | **Date** |
+|-----------|-----------|----------------|-----------|
+| Project Sponsor | PureSip Beverages |  |  |
+| Data Analyst | Evans G. |  |  |
+| Data Analytics Lead | Evans G. |  |  |
+
+---
+
+# 10. Next Steps
+
+Upon approval of this SOW, proceed to:
+1. Import and explore the Beverage Sales and Amazon Fine Food Reviews datasets.  
+2. Create a unified data dictionary describing all fields.  
+3. Begin the **PREPARE phase**, focusing on cleaning, merging, and logging transformations in the Data Changelog.
+
+---
+
+# 11. References
+
+- Kaggle Beverage Sales Dataset: <https://www.kaggle.com/datasets/sebastianwillmann/beverage-sales>  
+- Amazon Fine Food Reviews Dataset: <https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews>  
+- Google Data Analytics Framework (APAPASA)  
